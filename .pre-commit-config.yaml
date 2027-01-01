@@ -32,13 +32,13 @@ repos:
   # Workflow security (template injection, credential persistence, pinning...). Online
   # audits run only when GH_TOKEN is set, as in CI.
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.32.0
+    rev: v1.33.1
     hooks:
       - id: zizmor
 
   # Shell scripts (actionlint already checks the `run:` blocks of the workflows).
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
 
