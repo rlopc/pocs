@@ -4,7 +4,7 @@
 # Base images are pinned by tag and digest: the digest guarantees the content even
 # if the tag is moved, and Dependabot updates both together.
 FROM ghcr.io/astral-sh/uv:0.13.7@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490 AS uv
-FROM python:3.14.9-slim@sha256:35caba83af2fe6da9a5d922f9b0156f21d1246a48278c58a08bd253303ba42e8 AS python
+FROM python:3.14.11-slim@sha256:6d1ef73b35eb9aa9e2e268517bc82e2e8ec7a74dbac397b46c70b020331084d0 AS python
 
 # Builder: resolves the environment with uv, which does not reach the final image.
 FROM python AS builder
